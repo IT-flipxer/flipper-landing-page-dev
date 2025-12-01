@@ -6,13 +6,24 @@ import blueBgMobile from "@/assets/images/blueBgMobile.webp";
 import { Font } from "../ui/typography";
 import { useDeviceSizes } from "@/hooks";
 import { faqLovs } from "@/constants";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { CloseIcon, PlusIcon } from "../ui/icons";
 
 export const FAQ = () => {
   const { isDesktop } = useDeviceSizes();
 
   const [activeCategory, setActiveCategory] = useState(1);
+
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    setMounted(true);
+  }, []);
+
+  if (!mounted) {
+    return null; // Or skeleton
+  }
 
   return (
     <section className="lg:mb-10">

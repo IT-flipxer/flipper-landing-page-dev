@@ -1,16 +1,26 @@
 "use client";
 
 import * as React from "react";
-import Image from "next/image";
-import { images } from "@/constants";
 import { Font } from "../ui/typography";
 import ManPressingPhone from "@/assets/images/manPressingPhone.webp";
 import ManPressingPhoneMobile from "@/assets/images/manPressingPhoneMobile.webp";
 import { useDeviceSizes } from "@/hooks";
 import { Button } from "../ui/button";
+import { useState, useEffect } from "react";
 
 export function NewsLetter() {
-  const { isMobile } = useDeviceSizes();
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    setMounted(true);
+  }, []);
+
+  const { isDesktop } = useDeviceSizes();
+
+  if (!mounted) {
+    return null; // Or skeleton
+  }
 
   return (
     <section>
@@ -20,7 +30,7 @@ export function NewsLetter() {
           // backgroundImage: isMobile
           //   ? `url(${ManPressingPhoneMobile.src})`
           //   : `url(${ManPressingPhone.src})`,
-          backgroundImage: `url(${ManPressingPhone.src})`,
+          backgroundImage: `url(${isDesktop ? ManPressingPhone.src : ManPressingPhoneMobile.src})`,
           // backgroundPositionX: isMobile ? -200 : 0,
           backgroundPosition: "top center",
           // backgroundSize: "100%",
