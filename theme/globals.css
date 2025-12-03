@@ -19,11 +19,13 @@
     src: url("../assets/fonts/Satoshi-Bold.otf");
 }
 
-html {
-    scroll-behavior: smooth;
-}
-
 @import "tailwindcss";
+
+@layer base {
+    html {
+        @apply scroll-smooth;
+    }
+}
 
 /*:root {
     --white: #fff;

@@ -2,7 +2,8 @@ import * as React from "react";
 import Image from "next/image";
 import { images } from "@/constants";
 import { Font } from "../ui/typography";
-import { Divider, Divider2 } from "../ui/misc";
+import { Divider2 } from "../ui/misc";
+import Link from "next/link";
 
 export function Footer() {
   return (
@@ -10,15 +11,21 @@ export function Footer() {
       <div className="flex flex-col justify-center items-center gap-y-5">
         <Image src={images.logo} alt="Flipxer" width={58} height={58} />
         <div className="flex flex-row justify-center gap-x-12 md:gap-x-16">
-          <Font color="grey500" size="xs">
-            Terms of Service
-          </Font>
-          <Font color="grey500" size="xs">
-            Privacy Policy
-          </Font>
-          <Font color="grey500" size="xs">
-            Risk Disclosure
-          </Font>
+          <Link href={"terms-of-service"}>
+            <Font color="grey500" size="xs">
+              Terms of Service
+            </Font>
+          </Link>
+          <Link href={"privacy-policy"}>
+            <Font color="grey500" size="xs">
+              Privacy Policy
+            </Font>
+          </Link>
+          <Link href={"risk-disclosure"}>
+            <Font color="grey500" size="xs">
+              Risk Disclosure
+            </Font>
+          </Link>
         </div>
 
         <div className="px-[15%] md:px-[25%] lg:px-[30%] w-full md:py-2.5 lg:py-5">

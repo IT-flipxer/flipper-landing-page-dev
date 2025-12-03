@@ -2,7 +2,7 @@ import Image, { StaticImageData } from "next/image";
 import { Font } from "../ui/typography";
 import { images } from "@/constants";
 
-export const WhyResolve = () => {
+export const WhyFlipxer = () => {
   return (
     <section className="bg-background100 py-18" id="whyFlipxer">
       <header className="flex flex-col items-center gap-y-2 pb-9 px-12 lg:pb-12">

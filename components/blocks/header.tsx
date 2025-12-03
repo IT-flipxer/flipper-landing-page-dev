@@ -133,4 +133,55 @@ export const Header = () => {
     </header>
   );
 };
+
+export const SimpleHeader = () => {
+  return (
+    <header
+      // className="bg-background/10 backdrop-blur-[12.5px]"
+      className="fixed z-20 w-full bg-background
+      backdrop-blur-md"
+    >
+      <main className="px-[22px] lg:px-18 py-[15px] flex flex-row justify-between items-center">
+        <section className="flex flex-row gap-x-2 items-start">
+          <Image
+            src={images.logo}
+            alt="Flipxer icon"
+            className="w-[22px] h-[22px] lg:w-[34px] lg:h-[34px]"
+          />
+          <Image
+            src={images.brandName}
+            alt="Flipxer"
+            className="w-16 h-[22px]  lg:w-24 lg:h-8 mt-1"
+          />
+        </section>
+
+        {/*<section>
+          <div className="hidden lg:block">
+            <Button
+              text="Contact Us"
+              className="w-auto px-8! py-3 rounded-[10px]"
+              onClick={() => {
+                scrollToSection("contact");
+              }}
+            />
+          </div>
+          <button
+            className="lg:hidden"
+            onClick={() => setShowModal(!showModal)}
+          >
+            <HamburgerIcon />
+          </button>
+        </section>*/}
+      </main>
+
+      <div className="px-[10%] lg:px-[13%]">
+        <div
+          className="border-b-[0.5px] border-solid [border-image:linear-gradient(90deg,rgba(63,63,63,0.08),rgba(113,113,113,1),rgba(63,63,63,0.08))_1]
+      backdrop-blur-[25px] shadow lg:backdrop-blur-none w-full
+      "
+        ></div>
+      </div>
+    </header>
+  );
+};
 /* Frame 24 */

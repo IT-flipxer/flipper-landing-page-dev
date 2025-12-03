@@ -21,6 +21,8 @@ import liquidityIcon from "@/assets/images/liquidity.png";
 import supportIcon from "@/assets/images/support.png";
 import instantIcon from "@/assets/images/instant.png";
 import discreetIcon from "@/assets/images/discreet.png";
+import sunset from "@/assets/images/sunset.webp";
+import sunsetMobile from "@/assets/images/sunsetMobile.webp";
 
 const images = {
   assetsBg,
@@ -46,6 +48,8 @@ const images = {
   supportIcon,
   discreetIcon,
   liquidityIcon,
+  sunset,
+  sunsetMobile,
 };
 
 export default images;

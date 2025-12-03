@@ -7,7 +7,7 @@ import {
   Header,
   NewsLetter,
   Record,
-  WhyResolve,
+  WhyFlipxer,
 } from "@/components/blocks";
 
 export default function Home() {
@@ -20,7 +20,7 @@ export default function Home() {
       {/*Record*/}
       <Record />
       {/*Why Flipxer*/}
-      <WhyResolve />
+      <WhyFlipxer />
       {/*Asset*/}
       <Assets />
       {/*FAQ*/}
