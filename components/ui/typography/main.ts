@@ -26,6 +26,7 @@ const _variantsMapping = {
 
 const colors = {
   primary: "text-primary",
+  primary300: "text-primary300",
   foreground: "text-background",
   grey500: "text-grey500",
   grey800: "text-grey800",
@@ -34,6 +35,7 @@ const colors = {
   grey450: "text-grey450",
   grey400: "text-grey400",
   grey350: "text-grey350",
+  grey200: "text-grey200",
   grey100: "text-grey100",
   accent: "text-accent",
   accent300: "text-accent300",

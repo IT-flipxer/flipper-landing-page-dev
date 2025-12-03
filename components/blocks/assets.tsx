@@ -5,7 +5,7 @@ import { images } from "@/constants";
 
 export const Assets = () => {
   return (
-    <section className="px-[5%] pt-10 lg:pt-20 lg:pb-8">
+    <section className="px-[5%] pt-10 lg:pt-20 lg:pb-8 bg-white" id="assets">
       <div className="mb-8 flex flex-col items-center gap-y-1 lg:gap-y-2">
         <Font
           size="lg"

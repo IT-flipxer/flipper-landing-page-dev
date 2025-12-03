@@ -44,7 +44,7 @@ export const Button: React.FC<IButtonProp> = ({
       disabled={disabled}
       onClick={onClick}
       className={clsx({
-        "bg-primary font-satoshi400 hover:bg-primary500 flex w-[300px] cursor-pointer items-center justify-center rounded": true,
+        "bg-primary font-satoshi400 hover:opacity-90 flex w-[300px] cursor-pointer items-center justify-center rounded": true,
         "px-3 py-2": !size,
         "p-2": size === "sm",
         "px-4 py-2": size === "md",
@@ -56,6 +56,7 @@ export const Button: React.FC<IButtonProp> = ({
         "border-accent text-accent border bg-transparent hover:bg-transparent hover:opacity-90":
           variant === "outline",
         "text-white": variant == "primary",
+        "text-white bg-primary500": variant == "secondary",
         "bg-grey300 hover:none text-foreground": variant == "disabled",
         "bg-success300 text-background hover:bg-success200":
           variant == "secondary",

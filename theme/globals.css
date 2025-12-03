@@ -19,6 +19,10 @@
     src: url("../assets/fonts/Satoshi-Bold.otf");
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 @import "tailwindcss";
 
 /*:root {
@@ -46,6 +50,7 @@
     --color-white: #fff;
     --color-black: #000;
     --color-background: #ffffff;
+    --color-background100: #f7f8fc;
     --color-foreground: #171717;
     --color-primary: #305dc9;
     --color-primary300: #79a1ff;
@@ -71,6 +76,7 @@
     */
     --font-sans: var(--font-geist-sans);
     --font-mono: var(--font-geist-mono);
+    --font-satoshi300: satoshi300, "sans-serif";
     --font-satoshi400: satoshi400, "sans-serif";
     --font-satoshi500: satoshi500, "sans-serif";
     --font-satoshi700: satoshi700, "sans-serif";

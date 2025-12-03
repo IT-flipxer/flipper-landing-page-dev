@@ -1,22 +1,26 @@
 import {
   Assets,
+  Banner,
   ContactUs,
   FAQ,
   Footer,
+  Header,
   NewsLetter,
+  Record,
+  WhyResolve,
 } from "@/components/blocks";
 
 export default function Home() {
   return (
-    <main>
+    <main className="scroll-smooth">
       {/*Header*/}
-
+      <Header />
       {/*Banner*/}
-
-      {/*Info*/}
-
+      <Banner />
+      {/*Record*/}
+      <Record />
       {/*Why Flipxer*/}
-
+      <WhyResolve />
       {/*Asset*/}
       <Assets />
       {/*FAQ*/}

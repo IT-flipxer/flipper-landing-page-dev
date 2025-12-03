@@ -2,6 +2,7 @@ import * as React from "react";
 import Image from "next/image";
 import { images } from "@/constants";
 import { Font } from "../ui/typography";
+import { Divider, Divider2 } from "../ui/misc";
 
 export function Footer() {
   return (
@@ -20,8 +21,12 @@ export function Footer() {
           </Font>
         </div>
 
-        <div className="mt-15 flex flex-col items-center justify-center px-[9%] lg:px-0">
-          <div className="flex flex-col items-center justify-center">
+        <div className="px-[15%] md:px-[25%] lg:px-[30%] w-full md:py-2.5 lg:py-5">
+          <Divider2 />
+        </div>
+
+        <div className="flex flex-col items-center justify-center px-[9%] lg:px-0">
+          <div className="flex flex-col items-center justify-center lg:flex-row lg:gap-x-1">
             <Font fontType="satoshi700">
               &copy; 2025 WHITEROCK TECHNOLOGIES.
             </Font>

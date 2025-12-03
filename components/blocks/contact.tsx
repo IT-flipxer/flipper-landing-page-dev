@@ -8,7 +8,7 @@ import ConnectBg from "@/assets/images/connect.webp";
 
 export const ContactUs = () => {
   return (
-    <section className="bg-white lg:px-[8%] lg:pt-24 lg:pb-36">
+    <section className="bg-white lg:px-[8%] lg:pt-24 lg:pb-36" id="contact">
       <div
         className="bg-primary600 py-24 lg:py-12 px-[5%] bg-no-repeat bg-size-[400px] md:bg-size-[500px] lg:bg-size-[700px] lg:rounded-[20px]
         lg:flex lg:gap-x-10

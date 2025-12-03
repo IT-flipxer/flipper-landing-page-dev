@@ -3,3 +3,7 @@ export * from "./newsletter";
 export * from "./contact";
 export * from "./faq";
 export * from "./assets";
+export * from "./whyResolve";
+export * from "./record";
+export * from "./header";
+export * from "./banner";

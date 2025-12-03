@@ -15,6 +15,12 @@ import tether from "@/assets/images/tether.webp";
 import umbrellaCrypto from "@/assets/images/umbrellaCrypto.webp";
 import logo from "@/assets/images/logo.webp";
 import usdcIcon from "@/assets/images/usdc.webp";
+import lightningIcon from "@/assets/images/lightning.png";
+import securityIcon from "@/assets/images/security.png";
+import liquidityIcon from "@/assets/images/liquidity.png";
+import supportIcon from "@/assets/images/support.png";
+import instantIcon from "@/assets/images/instant.png";
+import discreetIcon from "@/assets/images/discreet.png";
 
 const images = {
   assetsBg,
@@ -34,6 +40,12 @@ const images = {
   umbrellaCrypto,
   logo,
   usdcIcon,
+  lightningIcon,
+  securityIcon,
+  instantIcon,
+  supportIcon,
+  discreetIcon,
+  liquidityIcon,
 };
 
 export default images;

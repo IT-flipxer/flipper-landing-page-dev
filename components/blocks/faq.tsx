@@ -26,7 +26,7 @@ export const FAQ = () => {
   }
 
   return (
-    <section className="lg:mb-10">
+    <section className="lg:mb-10" id="faq">
       <section
         style={{
           backgroundImage: `url(${isDesktop ? blueBg.src : blueBgMobile.src})`,
@@ -58,7 +58,7 @@ export const FAQ = () => {
                   fontType="satoshi500"
                   color="grey500"
                   size="xs"
-                  className="text-[13px]! lg:text-base!"
+                  className="text-[13px]! lg:text-base! text-center"
                 >
                   Get quick answers to questions asked by people like you
                 </Font>
